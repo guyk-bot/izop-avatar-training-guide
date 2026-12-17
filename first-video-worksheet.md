@@ -28,7 +28,9 @@ Copy this file into your working folder. Keep your answers brief and update the 
 ## Handoff
 
 - Saved edit and final playable MP4:
+- If the reel shows an interface, approved screenshots, narration cue, and editable animation source:
 - Caption file or timeline and audio source permissions:
 - Mobile playback, identity, voice, crop, caption sync and CTA checked:
 - For assigned distribution, saved previews and approved destinations, then confirmed status:
+- For keyword delivery, exact keyword, public Resources title and URL, published Instagram/Facebook permalinks sent to Guy, and confirmed test status:
 - One thing to reuse and one thing to change on the next original reel:
