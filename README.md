@@ -10,6 +10,8 @@ This guide teaches the production workflow Guy Kogen used for the **Solo Creator
 
 Your first handoff is a one-page brief, a timed read, an approved opening still, and a quote for **one** planned test or take. After review, deliver a playable vertical MP4 and the completed worksheet. Make one original reel before starting a batch.
 
+When you reach the edit, use the [Epidemic Sound catalog](audio/README.md) to find the music and effects by their original folder and filename. It includes the cue timings from Solo Creator.
+
 ### What you need
 
 - Your own ChatGPT and iZop access with permission to use the intended workspace and its generation budget. Connect the [official iZop connector](https://chatgpt.com/plugins/plugin_asdk_app_6ac85cb3ec00819192f40ad78808c024), then check that ChatGPT can see the correct workspace. A connected badge alone does not confirm the tools are callable.
