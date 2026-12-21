@@ -12,7 +12,7 @@ Your first handoff is a one-page brief, a timed read, an approved opening still,
 
 When you reach the edit, use the [Epidemic Sound catalog](audio/README.md) to find the music and effects by their original folder and filename. It includes the cue timings from Solo Creator.
 
-Use the [UI animation lesson](ui-animation.md) to turn real screenshots into readable motion graphics. If your reel offers a comment-to-DM guide, follow the [Resources and keyword handoff](resources-and-keywords.md) to create the public lead magnet and send Guy the published post URLs for activation.
+Use the [UI animation lesson](ui-animation.md) to turn real screenshots into readable motion graphics. If your reel offers a comment-to-DM guide, follow the [Resources and keyword handoff](resources-and-keywords.md) to prepare the public lead magnet. Use the [AutoDM setup and QA runbook](autodm-setup-and-qa.md) to connect the creator's own Instagram and Facebook profiles, get the eligible owner to save the automation on the exact draft before publishing, and test public replies and private guide delivery. Complete the [delivery test record](autodm-test-record.md) for every Reel.
 
 ### What you need
 

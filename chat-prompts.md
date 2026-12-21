@@ -33,3 +33,7 @@ CAMERA: Start already [BEHIND THE PRESENTER OR OTHER EXACT VIEW]. Show [ONE ACTI
 ```text
 Use @iZop to open [CUT PROJECT] or create it once from [ACCEPTED MASTER]. Work from the current revision. Keep the master dialogue continuous. Show [ASSET] on [SPOKEN PHRASE] and return for [CLOSING PHRASE]. Sync captions and effects to the actual speech. Make the exact local timing change [CHANGE, IF NEEDED]. Save the project and give me its link for playback and export. Leave distribution for a separate review.
 ```
+
+## 4. Prepare comment-to-DM delivery and verify the live flow
+
+Paste the [copy-ready prompt](autodm-setup-and-qa.md#copy-ready-instruction-for-a-new-chat) with the finished MP4, the creator's intended Instagram handle and Facebook Page, brand, keyword and public guide URL. Follow the runbook in order. For the Solo Creator campaign, the keyword is `VIDEO` and the exact article is https://www.izop.ai/blog/ai-avatar-reel-chatgpt-guide. Present the combined saved publishing review only after the eligible owner verifies the persisted automation. After authorized publication, complete a separate Instagram and Facebook test in the [delivery record](autodm-test-record.md).

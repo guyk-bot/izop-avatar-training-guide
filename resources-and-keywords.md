@@ -10,24 +10,37 @@ For a comment-to-guide reel, creating the **public iZop Resources page is part o
 
 ## 2. Agree on a keyword and publish through the approved route
 
-Agree with Guy on a short, distinctive word and use the same spelling in the reel, caption and handoff. Keep the project's first caption line:
+Agree with Guy on a short, distinctive word and use the same spelling in the Reel, caption and handoff. For a new Resources guide use the guide's exact public title. The Solo Creator case uses `VIDEO` with [the existing public AI avatar article](https://www.izop.ai/blog/ai-avatar-reel-chatgpt-guide), which you can reuse when the new Reel promises that same guide.
+
+Use the approved comment CTA as the first line on Instagram and Facebook, e.g.:
+
+> Comment VIDEO and I’ll DM you the full guide.
+
+> Comment VIDEO and I’ll send you the full guide in Messenger.
+
+For non-Meta platforms where the viewer needs a navigation instruction, use the actual Resources or blog path, for example:
 
 > Get the prompts + full guide: izop.ai → Resources → search ‘[exact video title]’.
 
-For Instagram and Facebook, use a separate line for the approved comment instruction. Agree on the activation plan with Guy before telling viewers to expect an automatic DM. Publish to the approved connected account and use iZop when the post needs to be linked to comment automation. If you plan to upload directly on Instagram or Facebook, check with Guy before publishing so he can confirm the post is eligible and can be linked.
+Agree on the activation plan with Guy before telling viewers to expect an automatic DM. Use iZop to publish to the creator's own approved connected Instagram professional account and Facebook Page. The native guide AutoDM feature is currently restricted to Guy's eligible iZop owner workspace, where the creator's authorized accounts can be connected under their designated brand. If you plan to upload directly on Instagram or Facebook, check with Guy before publishing so he can confirm the post is eligible and can be linked.
 
-## 3. Send Guy the exact published post URLs
+## 3. Save and verify the automation on the draft
 
-**Guy Kogen handles activation.** After publication, send him the live Instagram Reel URL and the live Facebook video or post URL for each platform you want to enable, along with the public Resources guide URL and exact keyword. Send the post permalinks rather than a profile, draft or preview link. Guy will check the connected account and set up the keyword for eligible posts.
+**The eligible owner handles configuration before publication.** Follow the [AutoDM setup and QA runbook](autodm-setup-and-qa.md) to connect and check the correct brand, prepare the actual media and platform captions, and save the guide rule on the existing unpublished iZop draft. The native connector tool `set_comment_guide_automation` requires the actual draft ID, keyword, title, public HTTPS URL and confirmation. Check its `verified: true` response. If you cannot configure it from your own chat, send Guy the saved draft and exact campaign details before the publishing review.
 
 ```text
-Guy, please activate the comment keyword for this video.
+Guy, please configure and verify the comment keyword on this saved draft before publication.
+Creator brand, Instagram handle and Facebook Page: [actual accounts]
+iZop saved draft ID: [ID]
 Keyword: [exact word]
-Resources guide title: [exact public title]
-Public Resources URL: [https://www.izop.ai/help/resources/...]
-Live Instagram Reel URL: [permalink, if applicable]
-Live Facebook post URL: [permalink, if applicable]
-Publishing account and route: [handle or Page, iZop or native upload]
+Guide title: [exact public title]
+Public HTTPS guide URL: [verified link]
+Signed-out link check: [result]
+Publishing route: [iZop or verified manual-link route]
 ```
 
-Treat the flow as active after Guy confirms that a test comment from another account received the expected private reply and the delivered link opened the correct guide. Test Instagram and Facebook separately if both are enabled. Record the tested links and status in your worksheet.
+## 4. Verify both platforms after authorized publication
+
+Check the same post's `post-status:<postId>` and ensure the Instagram/Facebook targets are actually posted and linked. Record the published permalinks. From an authorized secondary account, comment the exact keyword on each live post, verify the public reply and private access DM from the publishing creator, tap the access button, complete the existing follow step where shown, then open the actual guide link in the social in-app browser. Instagram checks follow status when Meta supplies it. Facebook asks for follow confirmation and trusts the tap, with a direct-link fallback when Meta rejects buttons. See the full runbook for checks and troubleshooting.
+
+Complete the [delivery test record](autodm-test-record.md) with a separate result for Instagram and Facebook. Treat the campaign as active-tested only when every requested Meta destination passes the end-to-end test. For a 404, wrong sender, missing DM or stuck follow step, follow the runbook and repair the original saved post with the owner. Keep the status pending until actual delivery is verified.

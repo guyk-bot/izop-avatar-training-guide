@@ -32,5 +32,5 @@ Copy this file into your working folder. Keep your answers brief and update the 
 - Caption file or timeline and audio source permissions:
 - Mobile playback, identity, voice, crop, caption sync and CTA checked:
 - For assigned distribution, saved previews and approved destinations, then confirmed status:
-- For keyword delivery, exact keyword, public Resources title and URL, published Instagram/Facebook permalinks sent to Guy, and confirmed test status:
+- For keyword delivery, exact creator brand and Meta accounts, keyword, public guide title and verified URL, exact draft ID and saved automation verification before publication, then live permalinks and separate end-to-end Instagram/Facebook test outcomes. Attach the completed [AutoDM delivery test record](autodm-test-record.md):
 - One thing to reuse and one thing to change on the next original reel:
