@@ -12,7 +12,7 @@ Your first handoff is a one-page brief, a timed read, an approved opening still,
 
 When you reach the edit, use the [Epidemic Sound catalog](audio/README.md) to find the music and effects by their original folder and filename. It includes the cue timings from Solo Creator.
 
-Use the [UI animation lesson](ui-animation.md) to turn real screenshots into readable motion graphics. If your reel offers a comment-to-DM guide, follow the [Resources and keyword handoff](resources-and-keywords.md) to prepare the public lead magnet. Use the [AutoDM setup and QA runbook](autodm-setup-and-qa.md) to connect the creator's own Instagram and Facebook profiles, get the eligible owner to save the all-comments automation (`matchAnyComment: true`) on the exact draft before publishing, and test public replies and private guide delivery. Complete the [delivery test record](autodm-test-record.md) for every Reel.
+Use the [UI animation lesson](ui-animation.md) to turn real screenshots into readable motion graphics. If your reel offers a comment-to-DM guide, follow the [Resources and keyword handoff](resources-and-keywords.md) to prepare the public lead magnet. Use the [AutoDM setup and QA runbook](autodm-setup-and-qa.md) to connect the creator's own Instagram and Facebook profiles, get the eligible owner to save the all-comments automation (`matchAnyComment: true`) on the exact draft before publishing, and test public replies and private guide delivery. Read [instant AutoDM operations](instant-autodm-operations.md) for multi-account onboarding, webhook setup, latency diagnostics and a copy-ready prompt. Complete the [delivery test record](autodm-test-record.md) for every Reel and creator account.
 
 ### What you need
 
