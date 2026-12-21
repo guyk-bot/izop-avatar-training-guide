@@ -26,13 +26,14 @@ Agree on the activation plan with Guy before telling viewers to expect an automa
 
 ## 3. Save and verify the automation on the draft
 
-**The eligible owner handles configuration before publication.** Follow the [AutoDM setup and QA runbook](autodm-setup-and-qa.md) to connect and check the correct brand, prepare the actual media and platform captions, and save the guide rule on the existing unpublished iZop draft. The native connector tool `set_comment_guide_automation` requires the actual draft ID, keyword, title, public HTTPS URL and confirmation. Check its `verified: true` response. If you cannot configure it from your own chat, send Guy the saved draft and exact campaign details before the publishing review.
+**The eligible owner handles configuration before publication.** Follow the [AutoDM setup and QA runbook](autodm-setup-and-qa.md) to connect and check the correct brand, prepare the actual media and platform captions, and save the guide rule on the existing unpublished iZop draft. The native connector tool `set_comment_guide_automation` requires the actual draft ID, keyword, title, public HTTPS URL and confirmation. Set `matchAnyComment: true` to deliver the guide for any eligible top-level comment, including typos and unrelated wording. Check its `verified: true` response. If you cannot configure it from your own chat, send Guy the saved draft and exact campaign details before the publishing review.
 
 ```text
 Guy, please configure and verify the comment keyword on this saved draft before publication.
 Creator brand, Instagram handle and Facebook Page: [actual accounts]
 iZop saved draft ID: [ID]
 Keyword: [exact word]
+Match any comment: true
 Guide title: [exact public title]
 Public HTTPS guide URL: [verified link]
 Signed-out link check: [result]
@@ -41,6 +42,6 @@ Publishing route: [iZop or verified manual-link route]
 
 ## 4. Verify both platforms after authorized publication
 
-Check the same post's `post-status:<postId>` and ensure the Instagram/Facebook targets are actually posted and linked. Record the published permalinks. From an authorized secondary account, comment the exact keyword on each live post, verify the public reply and private access DM from the publishing creator, tap the access button, complete the existing follow step where shown, then open the actual guide link in the social in-app browser. Instagram checks follow status when Meta supplies it. Facebook asks for follow confirmation and trusts the tap, with a direct-link fallback when Meta rejects buttons. See the full runbook for checks and troubleshooting.
+Check the same post's `post-status:<postId>` and ensure the Instagram/Facebook targets are actually posted and linked. Record the published permalinks. From an authorized secondary account, leave a top-level comment on each live post (also test a typo or unrelated comment from a fresh tester), verify the public reply and private access DM from the publishing creator, tap the access button, complete the existing follow step where shown, then open the actual guide link in the social in-app browser. Instagram checks follow status when Meta supplies it. Facebook asks for follow confirmation and trusts the tap, with a direct-link fallback when Meta rejects buttons. See the full runbook for checks and troubleshooting.
 
 Complete the [delivery test record](autodm-test-record.md) with a separate result for Instagram and Facebook. Treat the campaign as active-tested only when every requested Meta destination passes the end-to-end test. For a 404, wrong sender, missing DM or stuck follow step, follow the runbook and repair the original saved post with the owner. Keep the status pending until actual delivery is verified.
